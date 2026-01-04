@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>color changer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      function change() {
+        let r = Math.floor(Math.random() * 256);
+        let g = Math.floor(Math.random() * 256);
+        let b = Math.floor(Math.random() * 256);
+
+        let randomColor = `rgb(${r}, ${g}, ${b})`;
+        document.getElementById("colorbox").style.backgroundColor = randomColor;
+      }
+    </script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Color Changer</h1>
+
+      <div id="colorbox"></div>
+      <button id="changecolorbtn" onclick="return change()">
+        change color
+      </button>
+    </div>
+  </body>
+</html>

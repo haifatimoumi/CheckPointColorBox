@@ -1,0 +1,18 @@
+.container{
+    text-align: center;
+    margin-top: 20px;
+}
+
+#colorbox{
+    width: 100px;
+    height: 90px;
+    background-color: beige;
+    margin-bottom: 50px;
+   margin: 0 auto;
+   margin-bottom: 50px;
+   
+}
+#changecolorbtn{
+    width: 150px;
+    height: 40px;
+}
